@@ -7,7 +7,9 @@ The purpose of *fminsearch* is to provide a simple heuristic for non-linear regr
 The core algorithm is a variation on the golden rule of speeding changes in the values of the parameters that decrease the objective function (cost function), while reversing and slowing it down otherwiese. Accordingly, the core algorithm only really has two lines
 
 ```javascript
-var funParm=function(P){return Opt.objFun(y,fun(x,P))}//function (of Parameters) to minimize
+var funParm=function(P){
+    return Opt.objFun(y,fun(x,P)) // Objective function will compare y with the predicted fun(x)
+}
 	              // silly multi-univariate screening
 for(var j=0;j<n;j++){ // take a step for each parameter, js will otherwise pass by reference
 	P1=[...P0]; // clone array
