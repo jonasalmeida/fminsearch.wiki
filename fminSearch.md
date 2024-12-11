@@ -9,12 +9,12 @@ The core algorithm is a variation on the golden rule of speeding changes in the 
 ```javascript
 var funParm=function(P){return Opt.objFun(y,fun(x,P))}//function (of Parameters) to minimize
 	              // silly multi-univariate screening
-for(var j=0;j<n;j++){ // take a step for each parameter
-	P1=cloneVector(P0);
+for(var j=0;j<n;j++){ // take a step for each parameter, js will otherwise pass by reference
+	P1=[...P0]; // clone array
 	P1[j]+=step[j];
 	if(funParm(P1)<funParm(P0)){ // if parm value going in the righ direction
 		step[j]=1.2*step[j]; // go a little faster
-		P0=cloneVector(P1);
+		P0=[...P1];
 	}
 	else{ // if not
 		step[j]=-(0.5*step[j]); // reverse and go slower
