@@ -20,6 +20,16 @@ for(var j=0;j<n;j++){ // take a step for each parameter
 } 
 ```
 
+### Logistic regression
+A simple illustrative example could be the parameterization of logistic regression:
+
+```javascript
+function logistic(x,P){
+    return x.map(
+        xi => 1 / (1 + Math.exp(-(P[0] + (P[1] * xi))))
+    )
+}
+```
 
 
 ### What
