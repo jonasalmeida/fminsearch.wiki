@@ -8,7 +8,7 @@ The core algorithm is a variation on the golden rule of speeding changes in the 
 
 ```javascript
 var funParm=function(P){
-    return Opt.objFun(y,fun(x,P)) // Objective function will compare y with the predicted fun(x)
+    return Opt.objFun(y,fun(x,P)) // Objective function will compare y with the predicted fun(x), default to SSD
 }
 	              // silly multi-univariate screening
 for(var j=0;j<n;j++){ // take a step for each parameter, js will otherwise pass by reference
