@@ -1,6 +1,6 @@
 These two functions represent different mathematical models with distinct properties and applications. Let's break down each function and then analyze their relationship.
 
-**Function 1: Sigmoid Function**
+## Function 1: Sigmoid Function
 
 `xi => 1 / (1 + Math.exp(-(P[0] + (P[1] * xi))))`
 
@@ -17,7 +17,7 @@ This is a classic **sigmoid function**, also known as a logistic function. Here'
   * **Monotonic:** The output increases as the input increases.  
   * **Differentiable:** Important for optimization algorithms.
 
-**Function 2: Rational Function**
+## Function 2: Rational Function
 
 `xi => P[0] + 1 / (1/(P[1]*(xi-P[2])) + 1/P[3])`
 
